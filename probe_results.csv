@@ -1,0 +1,43 @@
+img,type,question,answer,ok
+everyday.jpg,description,Describe this image in detail.,"The image depicts a modern, well-lit living room and kitchen area. The room features a warm, inviting atmosphere with a combination of wooden flooring, a dining table, and a kitchen counter. The dining table is rectangular and made of wood, with a smooth surface and a few chairs placed around it. The chairs are upholstered in a dark color, possibly black or dark brown, and have a modern design.
+
+The kitchen counter is situated to the right of the dining table. It is a large, rectangular surface with a few items on it, including a microwave, a to",
+everyday.jpg,open,"What is the most unusual thing in this image, and why?",The most unusual thing in this image is the dining table and chairs in the kitchen area. The dining table and chairs are in a different color and style compared to the rest of the kitchen.,
+everyday.jpg,counting,How many people (or main objects) are in this image? Answer with a number.,2.,
+everyday.jpg,spatial,"What is to the left of the main object, and what is behind it?",There is a wall to the left of the main object.,
+everyday.jpg,text,Read all the text visible in this image.,A woman is standing in a bright yellow kitchen.,
+sign.jpg,description,Describe this image in detail.,"The image depicts a highway scene with a prominent focus on a green highway sign that runs horizontally across the image. The sign is mounted on a metal barrier, which is part of a larger structure that appears to be a highway overpass or bridge. The sign is rectangular and features white text on a green background. The text on the sign reads ""NORTH 101"" in large, bold letters. Below this, there are two smaller lines of text: ""VENTURA"" and ""HOLLYWOOD BLVD."" These lines are also in white and are oriented vertically",
+sign.jpg,open,"What is the most unusual thing in this image, and why?","The most unusual thing in this image is the presence of a car on the highway. Cars are not usually found on a highway, and it is unusual to see a car on a highway.",
+sign.jpg,counting,How many people (or main objects) are in this image? Answer with a number.,1.,
+sign.jpg,spatial,"What is to the left of the main object, and what is behind it?",There is a light pole to the left of the main object.,
+sign.jpg,text,Read all the text visible in this image.,Green street signs that say North Ventura Blvd and Hollywood Blvd.,
+crowd.jpg,description,Describe this image in detail.,"The image depicts a group of children, likely school children, gathered together in a formal setting. The photograph appears to be taken in a school or a similar institution, given the presence of uniforms and the formal arrangement of the children. The children are seated in various poses, some standing, some kneeling, and some sitting on the floor. They are all smiling and appear to be engaged in a moment of activity or celebration.
+
+The background of the image is a brick wall, which is typical of many schools in the past. The wall is old and weathered, suggesting that the photograph was taken",
+crowd.jpg,open,"What is the most unusual thing in this image, and why?","The most unusual thing in this image is the presence of a large group of children, which is unusual for a photograph taken in a school setting. This could suggest that the photograph was taken during a time when children were not allowed to attend school, or it was taken in a different location, such as a museum or a schoolyard.",
+crowd.jpg,counting,How many people (or main objects) are in this image? Answer with a number.,20.,
+crowd.jpg,spatial,"What is to the left of the main object, and what is behind it?",There is a wall to the left of the main object.,
+crowd.jpg,text,Read all the text visible in this image.,"The image is a black and white photograph of a group of children. The photograph is taken in a formal setting, with a brick wall in the background. The children are arranged in a semi-circle, with some standing and others kneeling. The children are dressed in a variety of clothing, including shirts, ties, and coats. Some children are wearing hats, and some have their hair tied back. The children are all smiling and appear to be happy and engaged.
+
+In the center of the photograph, there is a group of children sitting on the ground. The children are all looking at",
+chart.jpg,description,Describe this image in detail.,"The image is a bar chart titled ""Annual revenue (ME)."" The chart displays the annual revenue of a company over four different years, from 2021 to 2025. The x-axis represents the years, ranging from 2021 to 2025, while the y-axis shows the ME (Millions of U.S. dollars) on a linear scale from 0 to 30.
+
+### Description of the Data:
+
+1. **2021**:
+   - The bar for 2021 is",
+chart.jpg,open,"What is the most unusual thing in this image, and why?","The most unusual thing in this image is the title ""Annual revenue (ME)"" which is not related to the main subject of the image, which is the revenue of a company.",
+chart.jpg,counting,How many people (or main objects) are in this image? Answer with a number.,4.,
+chart.jpg,spatial,"What is to the left of the main object, and what is behind it?","The number 2021 is to the left of the main object, and it is behind the number 2022.",
+chart.jpg,text,Read all the text visible in this image.,"The image is a bar chart titled ""Annual revenue (ME)."" The x-axis is labeled ""2021,"" ""2022,"" ""2023,"" and ""2024."" The y-axis is labeled ""ME."" The chart shows four bars, each representing a different year.
+
+- **2021**: The bar is blue and extends from 10 to 19.
+- **2022**: The bar is blue and extends from 10 to 15.
+- **2023**:",
+spatial.jpg,description,Describe this image in detail.,"The image depicts a workspace setup, likely in a home office or a small office. The central focus is on a computer setup, which includes a monitor, keyboard, mouse, and a laptop. The computer is a Dell brand, identifiable by its white color and the presence of a Dell logo on the monitor. The monitor is displaying a blank screen, indicating that the computer is idle or not currently in use.
+
+To the left of the computer, there is a laptop, which is open. The laptop is white and has a sleek design, suggesting it is a portable model. The laptop is",
+spatial.jpg,open,"What is the most unusual thing in this image, and why?","The most unusual thing in this image is the presence of a giant printer in the corner of the room. While printers are often used for printing documents, this one is much larger and more elaborate, with a built-in monitor and speakers. This setup suggests that the person using the computer might be working on a large project or project that requires a high-quality printer.",
+spatial.jpg,counting,How many people (or main objects) are in this image? Answer with a number.,3.,
+spatial.jpg,spatial,"What is to the left of the main object, and what is behind it?",There is a window to the left of the main object.,
+spatial.jpg,text,Read all the text visible in this image.,"A white desk with a monitor, keyboard, mouse, and laptop.",
